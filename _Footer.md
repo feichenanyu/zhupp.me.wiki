@@ -1,1 +1,2 @@
-welcome & continue!
+
+<div align="center"> welcome & continue!</div>
